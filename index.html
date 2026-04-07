@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="jv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puzzle Struktur Pidato Basa Jawa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Puzzle Struktur Pidato Basa Jawa</h1>
+    <p class="subtitle">Seret kartu menyang urutan bagian sing bener ing ngisor iki</p>
+
+    <div class="tabs" id="tabs"></div>
+
+    <div class="legend">
+      <div class="leg"><div class="leg-dot leg-dot--struct"></div>Kartu Struktur — jeneng bagian</div>
+      <div class="leg"><div class="leg-dot leg-dot--contoh"></div>Kartu Conto — tuladha ukara</div>
+    </div>
+
+    <div class="banks">
+      <div class="bank-col bank-struct">
+        <div class="bank-head">Kartu Struktur</div>
+        <div class="bank-inner" id="bank-s"></div>
+      </div>
+      <div class="bank-col bank-contoh">
+        <div class="bank-head">Kartu Conto</div>
+        <div class="bank-inner" id="bank-c"></div>
+      </div>
+    </div>
+
+    <div class="slots-label">Urutan Struktur Pidato</div>
+    <div class="slots-wrap" id="slots"></div>
+
+    <div class="btn-row">
+      <button class="btn btn--primary" onclick="check()">Cek Jawaban</button>
+      <button class="btn" onclick="reset()">Ulangi</button>
+    </div>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
