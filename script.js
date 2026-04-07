@@ -5,69 +5,53 @@ const modes = [
     label: 'Pidato Resmi',
     parts: [
       {
-        struct: 'Salam Pambuka',
+        struct: 'Salam Pembuka',
         contoh: '"Assalamu\'alaikum wr. wb., para rawuh ingkang minulya."'
       },
       {
-        struct: 'Puji Syukur',
-        contoh: '"Puji syukur konjuk dhumateng Gusti Allah ingkang Maha Agung."'
+        struct: 'Purwaka Basa',
+        contoh: '"Puji syukur konjuk dhumateng Gusti ingkang Maha Agung. Kula ngaturaken panuwun amargi saged kempal ing acara menika."'
       },
       {
-        struct: 'Atur Pambuka / Tujuan',
-        contoh: '"Ing wekdal punika, kula badhe atur palapuran bab..."'
+        struct: 'Surasa Basa / Isi',
+        contoh: '"Wonten ing wekdal menika, kula badhe ngandharaken bab pentingipun pendidikan kangge generasi nem."'
       },
       {
-        struct: 'Isi / Surasa Pidato',
-        contoh: '"Wonten ing acara menika, kita badhe ngrembag bab..."'
+        struct: 'Wasana Basa',
+        contoh: '"Mekaten ingkang saged kula aturaken, mugi-mugi saget dados piwulang ingkang migunani tumrap kita sedaya."'
       },
       {
-        struct: 'Panutup / Kesimpulan',
-        contoh: '"Mekaten atur kula, mugi-mugi saget migunani."'
-      },
-      {
-        struct: 'Atur Panuwun',
-        contoh: '"Kula aturaken agunging panuwun dhumateng para rawuh."'
-      },
-      {
-        struct: 'Salam Panutup',
-        contoh: '"Wassalamu\'alaikum wr. wb., nuwun."'
+        struct: 'Panutup',
+        contoh: '"Wassalamu\'alaikum wr. wb. Nuwun, matur nuwun."'
       }
     ]
   },
-  // {
-  //   id: 'takresmi',
-  //   label: 'Pidato Tak Resmi',
-  //   parts: [
-  //     {
-  //       struct: 'Salam Pambuka',
-  //       contoh: '"Halo kabeh, sugeng pepanggihan ing wekdal iki!"'
-  //     },
-  //     {
-  //       struct: 'Pambuka / Basa-Basi',
-  //       contoh: '"Seneng banget bisa kumpul karo sedulur-sedulur kabeh ing kene."'
-  //     },
-  //     {
-  //       struct: 'Isi / Pokok Omong',
-  //       contoh: '"Aku arep crita babagan pengalaman kita bebarengan nalika..."'
-  //     },
-  //     {
-  //       struct: 'Guyonan / Cerita Ringan',
-  //       contoh: '"Eling ora nalika kita padha lucu-lucuan lan guguyu..."'
-  //     },
-  //     {
-  //       struct: 'Pesen / Harapan',
-  //       contoh: '"Muga-muga persahabatan kita tetep langgeng selawase."'
-  //     },
-  //     {
-  //       struct: 'Atur Panuwun',
-  //       contoh: '"Matur nuwun wis gelem ngrungokake omongku iki."'
-  //     },
-  //     {
-  //       struct: 'Salam Panutup',
-  //       contoh: '"Yasuwis, tetep semangat ya kabeh. Salam hangat!"'
-  //     }
-  //   ]
-  // }
+  {
+    id: 'takresmi',
+    label: 'Pidato Tak Resmi',
+    parts: [
+      {
+        struct: 'Salam Pembuka',
+        contoh: '"Halo kabeh, sugeng pepanggihan ing wekdal iki!"'
+      },
+      {
+        struct: 'Purwaka Basa',
+        contoh: '"Seneng banget bisa kumpul bareng karo konco-konco kabeh ing kene. Matur nuwun wis gelem teka."'
+      },
+      {
+        struct: 'Surasa Basa / Isi',
+        contoh: '"Aku pengin crita babagan pengalaman kita bareng nalika camping minggu kepungkur sing ora bakal dilalekake."'
+      },
+      {
+        struct: 'Wasana Basa',
+        contoh: '"Muga-muga cerita iki bisa dadi kenangan endah kanggo kita kabeh lan bisa ngeratake paseduluran."'
+      },
+      {
+        struct: 'Panutup',
+        contoh: '"Yasuwis, tetep semangat ya kabeh. Salam hangat lan matur nuwun!"'
+      }
+    ]
+  }
 ];
 
 // ===== STATE =====
